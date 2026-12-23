@@ -1,0 +1,35 @@
+{
+  "categories": [
+    {
+      "name": "Guias e Comparativos de Trabalho Freelancer",
+      "slug": "guias-trabalho-freelancer",
+      "description": "Análises, comparativos e guias de compra completos sobre Trabalho Freelancer.",
+      "subcategories": [
+        {
+          "name": "Melhores Opções de Trabalho Freelancer",
+          "slug": "melhores-trabalho-freelancer",
+          "description": "Seleção dos modelos e recomendações de destaque em Trabalho Freelancer.",
+          "articles": [
+            {
+              "title": "Guia Completo sobre Trabalho Freelancer: Como Escolher o Melhor para Você",
+              "slug": "guia-completo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dicas e Avaliações de Trabalho Freelancer",
+      "slug": "dicas-trabalho-freelancer",
+      "description": "Dicas práticas, cuidados e avaliações detalhadas sobre Trabalho Freelancer.",
+      "subcategories": [
+        {
+          "name": "Reviews e Cuidados em Trabalho Freelancer",
+          "slug": "reviews-trabalho-freelancer",
+          "description": "Perguntas frequentes, manutenção e avaliações sobre Trabalho Freelancer.",
+          "articles": []
+        }
+      ]
+    }
+  ]
+}
