@@ -2,7 +2,7 @@
 title: "Trabalho freelancer sp versus rj: onde estão as melhores oportunidades presenciais?"
 description: "Descubra onde encontrar as melhores oportunidades presenciais para freelancers em São Paulo e Rio de Janeiro. Compare vantagens e desafios das duas cidades na busca pelo sucesso profissional."
 pubDate: "2026-12-23"
-heroImage: "/images/trabalho-freelancer-sp-versus-rj-onde-estao-as-melhores-oportunidades-presenciai.jpg"
+heroImage: "https://images.pexels.com/photos/7730285/pexels-photo-7730285.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "trabalho freelance sp"
   - "mercado freelancer rj"

@@ -2,7 +2,7 @@
 title: "Como conseguir seu primeiro trabalho freelancer online sem portfólio ou experiência prévia"
 description: "Como conseguir seu primeiro trabalho freelancer online sem portfólio ou experiência prévia"
 pubDate: "2026-12-23"
-heroImage: "/images/como-conseguir-seu-primeiro-trabalho-freelancer-online-sem-portfolio-ou-experien.jpg"
+heroImage: "https://images.pexels.com/photos/29377241/pexels-photo-29377241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Freelancer"
   - "Primeiro Trabalho"

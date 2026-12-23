@@ -2,7 +2,7 @@
 title: "Trabalho freelancer: 7 armadilhas invisíveis que destroem sua produtividade e renda"
 description: "Trabalho freelancer: 7 armadilhas invisíveis que destroem sua produtividade e renda"
 pubDate: "2026-12-23"
-heroImage: "/images/trabalho-freelancer-7-armadilhas-invisiveis-que-destroem-sua-produtividade-e-ren.jpg"
+heroImage: "https://images.pexels.com/photos/12911654/pexels-photo-12911654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "trabalho freelance"
   - "produtividade freelancer"
